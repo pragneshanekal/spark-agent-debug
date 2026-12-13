@@ -1,0 +1,8 @@
+.venv/
+data/
+runs/
+eventlogs/
+spark-warehouse/
+__pycache__/
+metastore_db/
+derby.log

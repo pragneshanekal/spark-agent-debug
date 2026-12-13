@@ -1,0 +1,5 @@
+{
+  "rows": 29278,
+  "hash": "-5271646547457508478",
+  "schema": "amount_bucket:string, customers:bigint, order_date:date, orders:bigint, region:string, repeat_orders:bigint, revenue:decimal(22,2), segment:string, total_secs_between_orders:bigint"
+}

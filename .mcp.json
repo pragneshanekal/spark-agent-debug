@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "spark-history": {
+      "command": "uvx",
+      "args": ["--from", "mcp-apache-spark-history-server", "spark-mcp"],
+      "env": {
+        "SHS_SERVERS__LOCAL__URL": "http://localhost:18080",
+        "SHS_MCP__TRANSPORT": "stdio"
+      }
+    }
+  }
+}

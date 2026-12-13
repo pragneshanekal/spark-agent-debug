@@ -1,0 +1,6 @@
+[project]
+name = "spark-agent-debug"
+version = "0.1.0"
+description = "Closed-loop Spark bottleneck debugging: bench harness + compact plan/metrics report for coding agents"
+requires-python = ">=3.10,<3.13"
+dependencies = ["pyspark==3.5.4"]
